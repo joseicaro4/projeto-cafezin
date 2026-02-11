@@ -1,0 +1,35 @@
+* {
+    padding: 5px;
+    margin: 0px;
+    
+}
+
+.search {
+    color: #ffffff;
+    display: flex;
+    flex-direction: row;
+}
+
+.color{
+    background-color: #8a512b;
+}
+
+
+.menu {
+    display: flex;
+    flex-direction: row;
+    justify-content: space-evenly;
+    align-items: center;
+    margin-top: 20px;
+}
+
+.img{
+    background-image: url("./assets/photo-1521017432531-fbd92d768814.jpg");
+    background-repeat: no-repeat;
+    background-size: cover;
+    height: 500px;
+    width: auto;
+    display: flex;
+    align-items: center;
+    
+}
